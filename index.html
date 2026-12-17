@@ -47,9 +47,9 @@ var STEPS = [
  {type:"photo",pos:[166,152],
   fr:{t:"La Scène des Voix",w:"La grande scène",s:"Sur la grande scène, là où les auteurs prennent la parole, le troisième sceau vibre au son des histoires.",task:"Rapporte une photo de la scène, ou d'une rencontre avec un auteur."},
   km:{t:"ឆាកនៃសំឡេង",w:"ឆាកធំ",s:"នៅលើឆាកធំ ជាកន្លែងដែលអ្នកនិពន្ធឡើងនិយាយ ត្រាទីបីញ័រតាមសំឡេងនៃរឿងរ៉ាវ។",task:"ចូរថតរូបឆាក ឬការជួបជាមួយអ្នកនិពន្ធម្នាក់។"}},
- {type:"photo",pos:[204,198],
-  fr:{t:"Le Temple de Pierre",w:"Le temple au cœur du Salon",s:"Au milieu des stands se dresse un temple de pierre, gardé par deux nagas. Le quatrième sceau s'est caché sous son fronton sculpté.",task:"Rapporte une photo du temple."},
-  km:{t:"ប្រាសាទថ្ម",w:"ប្រាសាទនៅកណ្តាលពិព័រណ៍",s:"នៅកណ្តាលស្តង់ទាំងឡាយ មានប្រាសាទថ្មមួយឈរយ៉ាងស្កឹមស្កៃ ដែលមាននាគពីរការពារ។ ត្រាទីបួនបានលាក់ខ្លួននៅក្រោមហោជាងដែលឆ្លាក់យ៉ាងល្អ។",task:"ចូរថតរូបប្រាសាទនោះ។"}},
+ {type:"photo",pos:[109,236],
+  fr:{t:"Le Marché des Scribes",w:"Stand d'un éditeur cambodgien",s:"Parmi les stands des éditeurs, le quatrième sceau s'est glissé entre les pages d'un livre écrit en khmer.",task:"Trouve le stand d'un éditeur cambodgien et rapporte une photo de ton livre en khmer préféré."},
+  km:{t:"ផ្សារនៃអ្នកចារ",w:"ស្តង់គ្រឹះស្ថានបោះពុម្ពខ្មែរ",s:"នៅក្នុងចំណោមស្តង់គ្រឹះស្ថានបោះពុម្ព ត្រាទីបួនបានរអិលចូលចន្លោះទំព័រនៃសៀវភៅភាសាខ្មែរមួយ។",task:"ចូររកស្តង់គ្រឹះស្ថានបោះពុម្ពខ្មែរ ហើយថតរូបសៀវភៅភាសាខ្មែរដែលអ្នកចូលចិត្តជាងគេ។"}},
  {type:"quiz",answer:0,pos:[206,47],
   fr:{t:"L'Oracle des Festins",w:"Halle de restauration, côté nord",s:"Près de la grande halle où l'on mange, un oracle très ancien veille sur le cinquième sceau, entre deux bols de soupe. Il ne pose qu'une seule question.",
       q:"En novembre 2026, pendant le Sommet de la Francophonie, la France et l'IFC ont tenu un Pavillon France au Village de la Francophonie. Où se trouvait ce village ?",o:["Au parc de Wat Botum","Au Marché central","À Siem Reap, près d'Angkor","Sur l'île de Koh Pich"],h:"Regarde autour de toi : tu y es peut-être en ce moment !"},
@@ -372,7 +372,6 @@ function fairMap(hl){
    <rect x="252" y="86" width="14" height="66" fill="#FFB7AE" stroke="#FF9575"/>${String(m.kids).split(" ").map((w,j)=>`<text class="lbl" x="259" y="${166+j*12}" text-anchor="middle">${esc(w)}</text>`).join("")}
    <rect x="146" y="160" width="44" height="16" fill="#FFE552" stroke="#C9B21C"/><text class="lbl" x="141" y="172" text-anchor="end">${esc(m.stage)}</text>
    ${stalls}
-   <text class="lbl" x="220" y="202">${esc(m.temple)}</text>
    <g><rect x="${sx-12}" y="${sy-12}" width="24" height="24" fill="#3558A2"/><rect x="${sx-9}" y="${sy-9}" width="18" height="18" fill="none" stroke="#fff" stroke-width="1.5"/><text x="${sx}" y="${sy+1}" text-anchor="middle" dominant-baseline="central" style="font:700 9px Marianne,Arial;fill:#fff">IF</text></g>
    <text class="lbl" x="${sx+16}" y="${sy+4}" style="fill:#3558A2">${esc(m.stand)}</text>
    <g fill="#FF9575"><path d="M150 372 l-8 -8 h16z"/><path d="M286 190 l-8 -8 v16z"/><path d="M190 22 l-8 8 h16z"/><path d="M14 54 l8 -8 v16z"/></g>
